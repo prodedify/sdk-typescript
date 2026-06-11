@@ -1,11 +1,11 @@
 # @prodedify/sdk
 
-**Durable AI engineers, as an API.** Official TypeScript SDK for the
+**Agents that know your organization.** Official TypeScript SDK for the
 [Prodedify Platform](https://prodedify.com/products/api).
 
-Create an agent once — it keeps its own machine (hibernates when idle,
-resumes in ~1–2 seconds), its own memory (it remembers every prior run),
-and its own work history.
+Create an agent once — it remembers every prior run through a compounding
+organization memory graph (every fact provenance-labeled), keeps its own
+machine across sessions, and carries its full work history.
 
 > Prodedify is a **Claude partner**. The Platform runs on Claude.
 
